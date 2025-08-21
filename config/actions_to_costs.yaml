@@ -1,0 +1,7 @@
+defaults:
+  - _self_
+
+DEFAULT_ACTIONS_TO_COSTS:
+  0: 0.0 # Sleep
+  1: 0.0 # Flip
+  2: 0.0 # Check

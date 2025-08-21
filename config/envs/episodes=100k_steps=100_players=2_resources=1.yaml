@@ -1,0 +1,7 @@
+max_num_steps: 100
+num_players: 2
+num_resources: 1
+num_global_actions: 1
+num_episodes: 100000
+num_steps: 100
+save_every_k_episodes: 100

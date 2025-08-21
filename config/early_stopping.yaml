@@ -1,0 +1,6 @@
+# Default configuration for early stopping
+early_stopping:
+  enabled: False
+  patience: 5
+  min_delta: 0.01
+  window_size: 100

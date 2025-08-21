@@ -1,0 +1,4 @@
+type: BurstAgent
+phase: 8
+delay: null
+burst: 6

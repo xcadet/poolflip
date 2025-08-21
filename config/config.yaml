@@ -1,0 +1,22 @@
+defaults:
+  - actions_to_costs
+  - agents/defender@defender: ppo
+  - agents/attacker@attacker: periodic
+  - _self_
+
+# Hydra configuration
+hydra:
+  job:
+    chdir: true
+
+# Experiment parameters
+num_episodes: 2000
+num_steps: 100
+
+# Environment configuration
+env:
+  max_num_steps: 100
+  num_players: 2
+  num_resources: 1
+  num_global_actions: 1
+  actions_to_costs: ${DEFAULT_ACTIONS_TO_COSTS}
